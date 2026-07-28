@@ -39,7 +39,7 @@ Testing HIGHPMT on three external test sets (the test, Covid19, and neo files lo
 python test.py
 ```
 
-## Model Hyperparameter Settings
+## Hyperparameter Settings
 | Module | Hyperparameter | Value |
 | ---- | ---- | ---- |
 | Bottom-level graph network | Atom feature dimension | 25 |
@@ -62,7 +62,9 @@ python test.py
 | | Batch size | 512 |
 | | Maximum epochs | 150 |
 | | Early stopping patience | 10 |
-| Loss function | Focal loss alpha | 0.75 |
+| Loss function | Focal loss α | 0.75 |
+| | Focal loss γ | 2.0 |
+
 # Note
 Please ensure that the file extraction paths in the code match your local file storage paths. If they are inconsistent, you can update them in train/train2.py and dataloder/dataloder2.py.
 
